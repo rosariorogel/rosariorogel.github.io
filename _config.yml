@@ -109,7 +109,7 @@ author:
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope-square"
-      # url: "mailto:..." # placeholder removed; add a real address to show this link
+      url: "mailto:rosariorogel@scientificomm.info"
     - label: "UAEMex Website"
       icon: "fas fa-fw fa-link"
       url: "https://www.uaemex.mx/"
